@@ -9,9 +9,9 @@
 <p align="center">无后台服务依赖 · 框架无关内核 · 逐页 SVG 渲染 · DOCX 双向转换</p>
 
 <p align="center">
-  <a href="https://www.npmjs.com/package/@kwebdoc/core"><img src="https://img.shields.io/npm/v/@kwebdoc/core.svg" alt="npm version"></a>
+  <a href="https://github.com/chairui/kwebdoc-core/blob/main/package.json"><img src="https://img.shields.io/badge/npm-v0.1.0-007ec6.svg" alt="npm version"></a>
   <a href="https://github.com/chairui/kwebdoc-core/actions/workflows/ci.yml"><img src="https://github.com/chairui/kwebdoc-core/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="./LICENSE"><img src="https://img.shields.io/npm/l/@kwebdoc/core.svg" alt="license"></a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license"></a>
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Vite-8.4-646CFF?logo=vite&logoColor=white" alt="Vite">
 </p>
@@ -262,11 +262,11 @@ test/
 | 项 | 数值 |
 |---|---|
 | 统计区间 | 2026-11-19 — 2026-12-04 |
-| input tokens | 38,672,505 |
-| output tokens | 175,533 |
-| cache 读 tokens | 38,318,464（命中缓存，单独列示，不计入总量） |
-| **总 tokens（input + output）** | **38,848,038** |
-| 轮次 / 会话数 | 372 / 6 |
+| input tokens | 39,630,507 |
+| output tokens | 177,591 |
+| cache 读 tokens | 39,273,088（命中缓存，单独列示，不计入总量） |
+| **总 tokens（input + output）** | **39,808,098** |
+| 轮次 / 会话数 | 379 / 6 |
 
 > 数据随会话持续更新，最新明细与耗时见本地公共文档 `docs/修改历史与token统计-20261125.md`。
 
