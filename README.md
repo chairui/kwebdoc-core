@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/screenshots/app-icon-rounded.png" alt="kwebdoc" width="132">
+  <img src="https://raw.githubusercontent.com/chairui/kwebdoc-core/main/docs/screenshots/app-icon-rounded.png" alt="kwebdoc" width="132">
 </p>
 
 <h1 align="center">kwebdoc</h1>
@@ -20,7 +20,7 @@
   <a href="#why">为什么选择</a> · <a href="#features">特性</a> · <a href="#quick-start">快速开始</a> · <a href="#api">API</a> · <a href="https://github.com/chairui/kwebdoc-vue">Vue Demo</a> · <a href="https://github.com/chairui/kwebdoc-react">React Demo</a>
 </p>
 
-![kwebdoc 编辑器主界面](docs/screenshots/demo.png)
+![kwebdoc 编辑器主界面](https://raw.githubusercontent.com/chairui/kwebdoc-core/main/docs/screenshots/demo.png)
 
 > 画面来自 `@kwebdoc/vue` demo，展示 core 引擎的逐页渲染与编辑交互。
 
@@ -262,11 +262,11 @@ test/
 | 项 | 数值 |
 |---|---|
 | 统计区间 | 2026-11-19 — 2026-12-04 |
-| input tokens | 40,692,733 |
-| output tokens | 186,129 |
-| cache 读 tokens | 40,314,752（命中缓存，单独列示，不计入总量） |
-| **总 tokens（input + output）** | **40,878,862** |
-| 轮次 / 会话数 | 384 / 6 |
+| input tokens | 40,847,120 |
+| output tokens | 186,668 |
+| cache 读 tokens | 40,468,096（命中缓存，单独列示，不计入总量） |
+| **总 tokens（input + output）** | **41,033,788** |
+| 轮次 / 会话数 | 385 / 6 |
 
 > 数据随会话持续更新，最新明细与耗时见本地公共文档 `docs/修改历史与token统计-20261125.md`。
 
@@ -275,7 +275,7 @@ test/
 如果 kwebdoc 对你的项目有帮助，欢迎通过微信打赏支持后续维护、文档完善与新功能开发。金额随意，打赏不构成任何形式的技术支持或服务承诺；更欢迎通过 issue、PR 与 star 参与共建。
 
 <p align="center">
-  <img src="docs/screenshots/wechat-pay.jpg" alt="微信收款码" width="260">
+  <img src="https://raw.githubusercontent.com/chairui/kwebdoc-core/main/docs/screenshots/wechat-pay.jpg" alt="微信收款码" width="260">
 </p>
 
 <p align="center">微信扫码打赏</p>
