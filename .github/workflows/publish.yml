@@ -16,10 +16,26 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-          registry-url: https://registry.npmjs.org
+          cache: npm
       - run: npm ci
       - run: npm run build
       - run: npm test
-      - run: npm publish --access public --provenance
+      # Release 可能与已手动发布的 npm 版本对应（例如首个 Release）。
+      # 版本已存在时跳过 publish，避免 E403 version already exists。
+      - name: Check whether this version is already on npm
+        id: version_check
+        run: |
+          VERSION=$(node -p "require('./package.json').version")
+          if npm view "@kwebdoc/core@$VERSION" version >/dev/null 2>&1; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "@kwebdoc/core@$VERSION already published — skipping npm publish"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Publish to npm
+        if: steps.version_check.outputs.skip == 'false'
+        run: |
+          npm config set "//registry.npmjs.org/:_authToken" "$NODE_AUTH_TOKEN"
+          npm publish --access public --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
