@@ -8,6 +8,8 @@
 
 <p align="center">无后台服务依赖 · 框架无关内核 · 逐页 SVG 渲染 · DOCX 双向转换</p>
 
+<p align="center"><a href="https://chairui.github.io/kwebdoc-vue/"><b>在线 Demo</b></a> · 静态部署，无需后台</p>
+
 <p align="center">
   <a href="https://www.npmjs.com/package/@kwebdoc/core"><img src="https://img.shields.io/npm/v/@kwebdoc/core.svg" alt="npm version"></a>
   <a href="https://github.com/chairui/kwebdoc-core/actions/workflows/ci.yml"><img src="https://github.com/chairui/kwebdoc-core/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
