@@ -1,7 +1,23 @@
 {
   "name": "@kwebdoc/core",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Framework-independent document editor engine for kwebdoc",
+  "keywords": [
+    "docx",
+    "word",
+    "ooxml",
+    "document-editor",
+    "word-processor",
+    "wysiwyg",
+    "rich-text-editor",
+    "editor-engine",
+    "headless",
+    "framework-agnostic",
+    "svg",
+    "canvas",
+    "typescript",
+    "kwebdoc"
+  ],
   "type": "module",
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
@@ -38,9 +54,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/chairui/kwebdoc-core.git"
+    "url": "git+https://github.com/chairui/kwebdoc-core.git"
   },
-  "homepage": "https://github.com/chairui/kwebdoc-core#readme",
+  "homepage": "https://chairui.github.io/kwebdoc-vue/",
   "license": "MIT",
   "author": {
     "name": "chairui",
