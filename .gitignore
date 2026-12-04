@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tgz
+*.log
+.DS_Store
+.env
+.env.local
+
+# 浏览器测试产物
+playwright-report/
+test-results/
+coverage/
