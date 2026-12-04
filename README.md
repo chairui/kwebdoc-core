@@ -182,10 +182,10 @@ const editor = createKwebDoc({ readOnly: true })
 
 ## Demo 与开发
 
-| Demo | 地址 | 启动 |
-|---|---|---|
-| Vue 3 | http://127.0.0.1:5180 | 见 [`@kwebdoc/vue` 演示站](https://github.com/chairui/kwebdoc-vue#开发) |
-| React | http://127.0.0.1:5181 | 见 [`@kwebdoc/react` 演示站](https://github.com/chairui/kwebdoc-react#开发) |
+| Demo | 在线地址 | 本地启动 | 开发文档 |
+|---|---|---|---|
+| Vue 3 | **https://chairui.github.io/kwebdoc-vue/**（GitHub Pages 静态部署，无需后台） | http://127.0.0.1:5180 | 见 [`@kwebdoc/vue` 演示站](https://github.com/chairui/kwebdoc-vue#开发) |
+| React | 暂未上线 | http://127.0.0.1:5181 | 见 [`@kwebdoc/react` 演示站](https://github.com/chairui/kwebdoc-react#开发) |
 
 两个 demo 都通过 `file:../../kwebdoc-core` 依赖本仓库，因此开发者需要保持三仓库为兄弟目录，并**先构建 core**：
 
@@ -198,7 +198,7 @@ cd ../kwebdoc-vue && npm install && cd apps/demo-vue && npm run dev
 
 | 项 | 要求 |
 |---|---|
-| Node.js | `^20.19.0 \|\| >=22.12.0`（由 Vite 8.4.0 决定；CI 使用 Node 20） |
+| Node.js | `^20.19.0 \|\| >=22.12.0`（由 Vite 8.4.0 决定；CI 使用 Node 22） |
 | 包管理器 | npm 或 yarn，同一仓库内只用一种 |
 | 浏览器测试 | 本地 Playwright Chromium（由 `playwright-core` 按锁定版本安装） |
 
@@ -264,11 +264,11 @@ test/
 | 项 | 数值 |
 |---|---|
 | 统计区间 | 2026-11-19 — 2026-12-04 |
-| input tokens | 40,847,120 |
-| output tokens | 186,668 |
-| cache 读 tokens | 40,468,096（命中缓存，单独列示，不计入总量） |
-| **总 tokens（input + output）** | **41,033,788** |
-| 轮次 / 会话数 | 385 / 6 |
+| input tokens | 41,353,005 |
+| output tokens | 189,466 |
+| cache 读 tokens | 40,970,560（命中缓存，单独列示，不计入总量） |
+| **总 tokens（input + output）** | **41,542,471** |
+| 轮次 / 会话数 | 389 / 6 |
 
 > 数据随会话持续更新，最新明细与耗时见本地公共文档 `docs/修改历史与token统计-20261125.md`。
 
