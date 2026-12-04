@@ -10,3 +10,6 @@ dist/
 playwright-report/
 test-results/
 coverage/
+
+# 变更集（本地开发用，不发布到仓库）
+.changeset/
