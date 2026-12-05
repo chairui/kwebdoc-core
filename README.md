@@ -1,3 +1,5 @@
+<p align="center"><b>简体中文</b> · <a href="https://github.com/chairui/kwebdoc-core/blob/main/README.en.md">English</a></p>
+
 <p align="center">
   <img src="https://raw.githubusercontent.com/chairui/kwebdoc-core/main/docs/screenshots/app-icon-rounded.png" alt="kwebdoc" width="132">
 </p>
@@ -259,16 +261,16 @@ test/
 
 ### AI 协作与 Token 用量
 
-本项目由 AI 辅助生成与迭代，人工负责需求定义、方案选择、代码 review 与回归验证。下表是**截至 2026-12-04 的项目整体累计**（含 core / vue / react 三仓库与公共文档，并非只统计本仓库），数据源为本地公共文档 `docs/修改历史与token统计-20261125.md`：
+本项目由 AI 辅助生成与迭代，人工负责需求定义、方案选择、代码 review 与回归验证。下表是**截至 2026-12-05 的项目整体累计**（含 core / vue / react 三仓库与公共文档，并非只统计本仓库），数据源为本地公共文档 `docs/修改历史与token统计-20261125.md`：
 
 | 项 | 数值 |
 |---|---|
-| 统计区间 | 2026-11-19 — 2026-12-04 |
-| input tokens | 41,353,005 |
-| output tokens | 189,466 |
-| cache 读 tokens | 40,970,560（命中缓存，单独列示，不计入总量） |
-| **总 tokens（input + output）** | **41,542,471** |
-| 轮次 / 会话数 | 389 / 6 |
+| 统计区间 | 2026-11-19 — 2026-12-05 |
+| input tokens | 41,574,881 |
+| output tokens | 190,902 |
+| cache 读 tokens | 41,190,144（命中缓存，单独列示，不计入总量） |
+| **总 tokens（input + output）** | **41,765,783** |
+| 轮次 / 会话数 | 391 / 6 |
 
 > 数据随会话持续更新，最新明细与耗时见本地公共文档 `docs/修改历史与token统计-20261125.md`。
 
