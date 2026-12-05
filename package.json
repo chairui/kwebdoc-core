@@ -1,6 +1,6 @@
 {
   "name": "@kwebdoc/core",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Framework-independent document editor engine for kwebdoc",
   "keywords": [
     "docx",
@@ -10,6 +10,7 @@
     "word-processor",
     "wysiwyg",
     "rich-text-editor",
+    "web editor",
     "editor-engine",
     "headless",
     "framework-agnostic",

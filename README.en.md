@@ -186,8 +186,8 @@ All three point to the same state; an explicit `readOnly` prop takes precedence 
 
 | Demo | Online | Local dev | Docs |
 |---|---|---|---|
-| Vue 3 | **https://chairui.github.io/kwebdoc-vue/** (GitHub Pages, static, no backend) | http://127.0.0.1:5180 | [`@kwebdoc/vue` demo](https://github.com/chairui/kwebdoc-vue#开发) |
-| React | Not published yet | http://127.0.0.1:5181 | [`@kwebdoc/react` demo](https://github.com/chairui/kwebdoc-react#开发) |
+| Vue 3 | **https://chairui.github.io/kwebdoc-vue/** (GitHub Pages, static, no backend) | http://127.0.0.1:5180 | [`@kwebdoc/vue` demo](https://github.com/chairui/kwebdoc-vue/blob/main/README.en.md#development) |
+| React | Not published yet | http://127.0.0.1:5181 | [`@kwebdoc/react` demo](https://github.com/chairui/kwebdoc-react/blob/main/README.en.md#development) |
 
 Both demos depend on this repository via `file:../../kwebdoc-core`, so keep the three repositories as siblings and **build core first**:
 
